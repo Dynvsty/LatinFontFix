@@ -5,7 +5,7 @@
     "description": "Forces Latin/ASCII characters to render using bitmap font",
     "version": "${version}",
     "mcversion": "${mcversion}",
-    "authorList": ["LatinFontFix"],
+    "authorList": ["dynvsty"],
     "credits": "",
     "logoFile": "",
     "screenshots": [],
