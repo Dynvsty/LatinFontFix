@@ -1,0 +1,14 @@
+[
+  {
+    "modid": "latinfontfix",
+    "name": "LatinFontFix",
+    "description": "Forces Latin/ASCII characters to render using bitmap font",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["LatinFontFix"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
